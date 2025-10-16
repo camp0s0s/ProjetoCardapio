@@ -42,7 +42,7 @@ const menu=[
     {
         id:6,
         titulo:"jogo-6",
-        categoria:"rpg",
+        categoria:"jrpg",
         preço:100.00,
         img:"/src/assets/img.jpg",
         desc:"jogo top 6"
